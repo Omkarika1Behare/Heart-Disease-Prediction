@@ -1,0 +1,17 @@
+venv/
+.venv/
+
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+.vscode/
+
+.streamlit/
+
+.DS_Store
+Thumbs.db
+
+logistic_model.pkl
+tree_model.pkl
